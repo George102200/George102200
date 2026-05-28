@@ -5,7 +5,7 @@
 ### 💻 關於我
 - 🔭 我目前正在進行：**Agentic Coding 專案開發**
 - 🌱 我正在學習：**Deep Learning, Python, Web Development**
-- ⚡ 興趣：探索硬體效能極限與電競遊戲 (Forza Horizon, LOL)
+
 
 ### 🛠️ 技能樹
 <p align="left">
